@@ -1,0 +1,13 @@
+[package]
+name = "efidoom"
+version = "0.1.0"
+edition = "2024"
+
+
+[build-dependencies]
+bindgen = "0.71.0"
+cc = "1.3.0"
+
+[dependencies]
+log = "0.4.33"
+uefi = { version = "0.39.0", features = ["logger", "panic_handler"] }
